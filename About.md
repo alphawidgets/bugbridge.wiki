@@ -7,12 +7,16 @@ Most likely programmers, QA testers, and beta testers will benefit the most. It'
 
 ## Scenarios
 - Company-wide testing parties
-- Solo developers, level designers, game designers, QA testers running sessions in the editor or on the device
+- Solo developers, level designers, game designers, and QA testers running sessions in the editor or on the device
 - Beta testers with DEV builds and with access to Jira testing the build
 - Beta testers with DEV builds without Jira access will be able to send bug reports via email (WIP, v.1.2)
 
 ## Supported project management platforms
 Currently _Jira_ is the only supported platform but with more to follow in the next updates.
+
+## Privacy
+The plugin itself does not store any data. All reports are sent directly to Jira via the Api calls. No data is stored for statistical or diagnostic purposes.
+
 
 ## Supported platforms
 ### Standalone
