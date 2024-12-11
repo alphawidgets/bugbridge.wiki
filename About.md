@@ -2,6 +2,12 @@
 
 Adding the possibility for teams to report bugs directly into the project management system of their choice, right from the standalone applications or the Unreal Editor at runtime, will increase effectiveness and decrease the time necessary to create a bug report. 
 
+# Features making this useful
+- Reporting bugs in seconds
+- Not bulky and over-complicated
+- Automatic screenshot creation
+- Automatic device info attachment
+
 ## Audience
 Most likely programmers, QA testers, and beta testers will benefit the most. It's a great tool for teams of any size. Indirectly PMs as the tool will provide recognizable and consistent bug reports.
 
