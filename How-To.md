@@ -3,22 +3,22 @@
 The plugin settings reside in the **Project Settings/Plugins/Bug Bridge** section.
 <img width="1567" alt="Screenshot 2024-12-05 at 19 23 58" src="https://github.com/user-attachments/assets/9d3b3d69-5efb-4f7c-b1a8-6dbea7c714b4">
 
-### Jira
+## Jira
 
-#### Jira Account Name
+### Jira Account Name
 If you don't know the project name, ask your PM or if you already have access to Jira, you will find this information if you look at the Jira Url in your browser -> `https://{ACCOUNT_NAME}.atlassian.net/...`
 
-#### Jira User Name
+### Jira User Name
 This is your email associated with the Jira.
 
-#### Jira Api Token
+### Jira Api Token
 Please use the convenient button **Get Jira Api Token** in the plugin setting or [this link](https://id.atlassian.com/manage-profile/security/api-tokens). Click **Create API Token** on the website and follow the instructions. **Copy the Api Token**. The result should be the website looking like this (you can use any name you want, but the app should be there) 
 
 > Tip: Do not share or commit your API token in the repository
 
 <img width="594" alt="Screenshot 2024-12-03 at 16 38 31" src="https://github.com/user-attachments/assets/8bc4bcd0-41dc-4279-8d3f-c3def93cefe2">  
 
-#### Your projects and ticket types
+### Your projects and ticket types
 
 Before creating tickets, you need to specify 2 things:
 
@@ -28,27 +28,27 @@ The plugin lists all the available options your Jira portal provides. The Key of
 **2. Ticket Type**
 The ticket types differ depending on the project type you've selected. After the board selection, the plugin gets and displays all the options your project provides.
 
-#### Status
+### Status
 
 If the project and ticket types query works it's a good sign you configured everything correctly. If you get red text, the plugin will not work. Please get back to the config phase correct the information and try to get boards and ticket types again.
 
-### General | Ticket 
+## General | Ticket 
 
-#### Labels
+### Labels
 You can define custom labels you want the created tickets to have.
 
-#### Screenshot Saving
+### Screenshot Saving
 A screenshot is created right after the bug reporting window is opened and will be uploaded and attached automatically to the newly created ticket. The following options could modify how the screenshot filename will look like. 
 
 The default yields to `DefaultSession_ScreenShot_2024.12.03-15.44.31.png`
 
 <img width="352" alt="Screenshot 2024-12-03 at 17 12 13" src="https://github.com/user-attachments/assets/0bbc6f1b-0452-4fff-a9dc-cba05bee07a6">
 
-### Trello
+## Trello
 
 > Coming up in the next version 1.1
 
-### Email (for beta testers with no jira access)
+## Email (for beta testers with no jira access)
 
 > Coming up in the next version 1.2
 
