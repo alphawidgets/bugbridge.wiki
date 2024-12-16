@@ -44,14 +44,6 @@ The default yields to `DefaultSession_ScreenShot_2024.12.03-15.44.31.png`
 
 <img width="352" alt="Screenshot 2024-12-03 at 17 12 13" src="https://github.com/user-attachments/assets/0bbc6f1b-0452-4fff-a9dc-cba05bee07a6">
 
-## Trello
-
-> Coming up in the next version 1.1
-
-## Email (for beta testers with no jira access)
-
-> Coming up in the next version 1.2
-
 ## Generic
 
 # Runtime - taking bugs
