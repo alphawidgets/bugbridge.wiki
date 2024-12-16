@@ -1,4 +1,4 @@
-# Configuration
+# Set-up the plugin
 
 The plugin settings reside in the **Project Settings/Plugins/Bug Bridge** section.
 <img width="1567" alt="Screenshot 2024-12-05 at 19 23 58" src="https://github.com/user-attachments/assets/9d3b3d69-5efb-4f7c-b1a8-6dbea7c714b4">
