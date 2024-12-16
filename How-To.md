@@ -14,9 +14,9 @@ This is your email associated with the Jira.
 #### Jira Api Token
 Please use the convenient button **Get Jira Api Token** in the plugin setting or [this link](https://id.atlassian.com/manage-profile/security/api-tokens). Click **Create API Token** on the website and follow the instructions. **Copy the Api Token**. The result should be the website looking like this (you can use any name you want, but the app should be there) 
 
-<img width="594" alt="Screenshot 2024-12-03 at 16 38 31" src="https://github.com/user-attachments/assets/8bc4bcd0-41dc-4279-8d3f-c3def93cefe2">
-
 > Tip: Do not share or commit your API token in the repository
+
+<img width="594" alt="Screenshot 2024-12-03 at 16 38 31" src="https://github.com/user-attachments/assets/8bc4bcd0-41dc-4279-8d3f-c3def93cefe2">  
 
 #### Your projects and ticket types
 
